@@ -1,0 +1,55 @@
+{
+  "headline": "小宝圣诞节快乐",
+  "theme": "classic",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 11
+  },
+  "photos": [
+    {
+      "src": "/photos/photo-01.jpg",
+      "title": "03a519222409bec3663b269bf89e8889"
+    },
+    {
+      "src": "/photos/photo-02.jpg",
+      "title": "35af5758d1917c5a3f98c13e44e5e5c2"
+    },
+    {
+      "src": "/photos/photo-03.jpg",
+      "title": "45a9b85914ec154d1171f7e2f1884e85"
+    },
+    {
+      "src": "/photos/photo-04.jpg",
+      "title": "71bc55ae72e9de024b58ba0335674995"
+    },
+    {
+      "src": "/photos/photo-05.jpg",
+      "title": "7325dadf5c1f6ff0969fe5670509433b"
+    },
+    {
+      "src": "/photos/photo-06.jpg",
+      "title": "388419bd0f10529b617288df2cfac319"
+    },
+    {
+      "src": "/photos/photo-07.jpg",
+      "title": "787215177644cdfe5990d980350accca"
+    },
+    {
+      "src": "/photos/photo-08.jpg",
+      "title": "a1a507e1c78a29e8fbb75c8c3fb9709f"
+    },
+    {
+      "src": "/photos/photo-09.jpg",
+      "title": "b4e9d6dc764b24b1949a0892bc634bd1"
+    },
+    {
+      "src": "/photos/photo-10.jpg",
+      "title": "c22b0aa127ac86ff9edf3102761e8865"
+    },
+    {
+      "src": "/photos/photo-11.jpg",
+      "title": "df6f0b598326d8edb1f99e823ae33087"
+    }
+  ],
+  "configVersion": "1798137834171"
+}

@@ -1,0 +1,11 @@
+*.wasm binary
+*.task binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.mjs text
+*.js text
+*.css text
+*.json text
+*.html text
